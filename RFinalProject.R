@@ -159,43 +159,54 @@ if (!dir.exists("plots")) dir.create("plots")
 # Record the adjusted R-squared in your written answer.
 
 
-# 13. Write the linear models for holidays and non-holidays. Is the slope
-#     of temperature the same or different for these two models? How about
-#     the slope for feeling temperature? Why or why not?
-
+# 13. Using your fitted multiple regression model, write the two regression
+#     equations: one for non-holidays and one for holidays. Clearly identify
+#     the intercept and the slope for feeling temperature in each equation.
+#     Are the slopes mathematically the same or different? Explain how the
+#     interaction between feeling temperature and holiday affects these
+#     equations.
+#
 # Hint: Use the interaction structure from model_full to write two separate
 #       equations (one for holiday = "no", one for holiday = "yes").
 #
 # TODO:
 # - Use the coefficients from summary(model_full).
-# - Derive separate equations in your written response.
+# - Write the two equations in your written response.
+# - State whether the slopes are the same or different and explain why.
 
 
-# 14. Interpret the slopes of season and feeling temperature. If the slopes
-#     are different for holidays and non-holidays, make sure to interpret
-#     both. If the variable has multiple levels, make sure you interpret
-#     all the slope coefficients associated with it.
-
+# 14. Interpret the effect of feeling temperature on total daily bike rentals
+#     in context. Interpret the slope for non-holidays and the slope for
+#     holidays. Explain what the difference in slopes implies about
+#     bike-riding behavior. Comment on whether this difference is
+#     statistically meaningful.
+#
 # TODO:
-# - Use the coefficients for season and atemp_c (and interactions, if any).
-# - Write interpretations in your own words in the written section.
+# - Use the atemp coefficient and the holiday interaction coefficient.
+# - Write both interpretations in complete sentences.
+# - Include a brief comment on statistical significance.
 
 
-# 15. Interpret the intercept. If the intercept is different for holidays
-#     and non-holidays, make sure to interpret both.
-
+# 15. Interpret the intercept of the full model in context. Clearly describe
+#     the baseline day defined by the reference categories and the zero-values
+#     of the predictors. Then explain how the predicted baseline changes on
+#     holidays.
+#
 # TODO:
-# - Use your model equations from Question 13.
-# - Explain what the intercept(s) mean in context.
+# - Use the intercept from summary(model_full).
+# - List the reference categories for all factor variables.
+# - Explain what the intercept represents on non-holidays and on holidays.
 
 
-# 16. According to this model, assuming everything else is the same, in
-#     which season does the model predict total daily bike rentals to be
-#     highest and which to be the lowest?
-
+# 16. According to this model, holding everything else constant, in which
+#     season does the model predict total daily bike rentals to be highest
+#     and in which season does the model predict the lowest?
+#
 # TODO:
-# - Use the model_full coefficients to compare seasons.
+# - Use the season coefficients from model_full.
+# - Identify the highest and lowest seasons relative to the baseline.
 # - Answer in the written section.
+
 
 
 
@@ -218,14 +229,16 @@ if (!dir.exists("plots")) dir.create("plots")
 # 12. Adjusted R2 of the full model and what it means:
 # Answer:
 
-# 13. Linear models for holidays vs non-holidays; compare slopes:
+# 13. Regression equations for non-holidays vs holidays (interaction structure):
 # Answer:
 
-# 14. Interpretation of slopes for season and feeling temperature:
+# 14. Interpretation of feeling temperature slopes for non-holidays and holidays:
 # Answer:
 
-# 15. Interpretation of intercept(s):
+# 15. Interpretation of the intercept and baseline day (and holiday shift):
 # Answer:
 
-# 16. Predicted highest and lowest seasons (with reasoning):
+# 16. Predicted highest and lowest seasons based on season coefficients:
 # Answer:
+
+
